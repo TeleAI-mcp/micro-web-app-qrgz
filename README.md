@@ -1,2 +1,3 @@
-# micro-web-app-qrgz
-Automated issue comment bot repository
+# Micro Web App Qrgz
+
+Automated issue comment bot repository.
